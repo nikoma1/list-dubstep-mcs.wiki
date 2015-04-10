@@ -1,4 +1,4 @@
-This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want to add some tune.
+This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want to add some tune to be added.
 
 **Flowdan**
 
