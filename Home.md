@@ -1,3 +1,5 @@
+This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets.
+
 **Flowdan**
 
 [The Bug Ft. Killa P & Flowdan - Skeng](https://www.youtube.com/watch?v=MfP20D_V0Zg)
@@ -282,6 +284,581 @@
 
 [Killa P x P0gman - Panty Drop](https://soundcloud.com/killa-p-music/killa-p-x-p0gman-panty-drop)
 
-**Link to the second part**
+**Beezy**
 
-[link to the second part (because of reddit character limit)](http://www.reddit.com/r/realdubstep/comments/2879b1/list_of_dubstep_tunes_with_mcs_spitting/cjo10aa)
+[Beezy ‎– Lost In Translation](http://www.discogs.com/Beezy-Lost-In-Translation/release/4698877)
+
+Beezy - A Day In The Life (Free Album, can't find working link)
+
+[Beezy - Blackout EP](http://www.discogs.com/Beezy-Blackout-EP/release/4761446)
+
+[Beezy - Thoughts In Retrospect (L-Wiz Remix)](https://www.youtube.com/watch?v=i-Fn2a9uKGY)
+
+[Beezy - Day In The Life Of](https://www.youtube.com/watch?v=cmKXC5mKMOc)
+
+**Jammer**
+
+[Cotti Vs. Mr. Party Ft. Jammer - Dem Fi Know](https://www.youtube.com/watch?v=A5GmAzoHBjo)
+
+[Jammer - Better Than (Lorn Remix) ](https://www.youtube.com/watch?v=LnVSrS4F1do)
+
+[Jammer - I'm a Big Man (Benga & Coki - Night)](http://jammer.bandcamp.com/track/im-a-big-man)
+
+[Jammer - Burnin' (Coki - Burnin')](https://www.youtube.com/watch?v=cF7ZtIMLCpI)
+
+**Roachee**
+
+[Roachee, Trim & Stutta - Sick Things](https://www.youtube.com/watch?v=iHM992iiYng)
+
+[Roachee - SITH Lord (The Prodigy - Breathe remix by Numbernin6)](https://www.youtube.com/watch?v=BD6SsBy_Hh4)
+
+[Roachee & Trim - F64 (Remix)](https://soundcloud.com/starkbot/roachee-trim-f64)
+
+**Devilman AKA D-E-Velopment**
+
+[Devilman on 'Benga - Evolution'](https://www.youtube.com/watch?v=L-sL0n2BdfQ)
+
+[Megalodon & D-E-Velopment - Everybody Runs](https://soundcloud.com/megalodon/megalodon-d-e-velopment-everybodyruns)
+
+[D-E-Velopment - Dutty Bastard](https://www.youtube.com/watch?v=W_wK16wFTio)
+
+[D-E-Velopment - Get You Wid It](https://www.youtube.com/watch?v=mQgN3iDaW8g)
+
+[D-E-Velopment - Dutty Guy](https://www.youtube.com/watch?v=bkOfscN9-DQ)
+
+[D-E-Velopment - Two Formats](https://www.youtube.com/watch?v=IGxXZLUOFCU)
+
+[Sinkro Dan & Skinzmann Ft. D-E-Velopment - In a Minute](https://www.youtube.com/watch?v=Whgn3NII5Hc)
+
+[Devilman Ft. Mayhem - In A clash](https://www.youtube.com/watch?v=IOpuzHHjqjI)
+
+**Trim**
+
+[Skream Ft. Trim - Tweedle Dee, Tweedle Dumb](http://grooveshark.com/#!/s/Tweedle+Dee+Tweedle+DUMB+Feat+Trim/4ld1bV?src=5)
+
+[Trim - Brothers (Instrumental is 'JME - African Zulu Warrior')](https://www.youtube.com/watch?v=n8qnw7YlHHI)
+
+[Dusk + Blackdown Ft. Trim - The Bits](https://www.youtube.com/watch?v=1nBpEP8_QtI)
+
+[Scratchy and Trim - 'Wonder - What' Freestyle](https://www.youtube.com/watch?v=QaZVtiQnUVQ)
+
+[Starkey Ft. Trim - They Don't Know Me](https://www.youtube.com/watch?v=1uYtzx9mFDk)
+
+[Dark Tantrums Ft. Trim - Notice Now](https://soundcloud.com/dark_tantrums/dark-tantrums-notice-now-ft)
+
+[Starkey Ft. Trim - DPMO](https://soundcloud.com/slit-jockey-records/starkey-dpmo-ft-trim)
+
+**Virus Syndicate**
+
+[Milanese vs Virus Syndicate - Dead Man Walking](https://www.youtube.com/watch?v=R8-4Aos6smI)
+
+[Milanese vs Virus Syndicate - Dead Man Walking (Distance Remix)](http://grooveshark.com/#!/s/Dead+Man+Walking+Distance+Remix/2BexJw?src=5)
+
+[Milanese vs Virus Syndicate - Dead Man Walking VIP](http://grooveshark.com/#!/s/Dead+Man+Walking+V+I+P/4kHupq?src=5)
+
+[Virus Syndicate - Slow Down](https://www.youtube.com/watch?v=Xj4bXFplcsw)
+
+[Virus Syndicate - Anything](https://www.youtube.com/watch?v=9LjTw-sG9GQ)
+
+[Virus Syndicate - Hijack](https://soundcloud.com/virussyndicate/05-virus-syndicate-hijack-the-breakout-trilog)
+
+[Virus Syndicate - Bitch](https://soundcloud.com/virussyndicate/04-virus-syndicate-bitch-the-breakout-trilogy)
+
+**TaLabun**
+
+[De Niro & Ezra Ft. TaLabun - Man Down](https://soundcloud.com/deniro/ezra-feat-talabun-man-down)
+
+[De Niro & TaLabun - Mode](https://soundcloud.com/deniro/de-niro-talabun-mode)
+
+[De Niro Ft. TaLabun - New Era](https://soundcloud.com/deniro/de-niro-feat-talabun-new-era)
+
+[Aggz Ft. TaLabun - Hell or Win](https://soundcloud.com/audio-evil/aggz-ft-talabun-hell-or-win)
+
+[Aggz Ft. TaLabun - Dark to the Bone](https://soundcloud.com/audio-evil/aggz-ft-talabun-dark-to-the)
+
+[Aggz Ft. TaLabun - Duppy Dem](https://soundcloud.com/audio-evil/aggz-ft-talabun-duppy-dem)
+
+[Truth Ft. TaLabun - Them](https://soundcloud.com/truthdubstep/truth-ft-talabun-them)
+
+[Duckem & Step-A-Side Ft. TaLabun - Man of Prey](https://soundcloud.com/step-a-side/duckem-step-a-side-ft-talabun)
+
+[Duckem Ft. TaLabun - Retaliate](https://soundcloud.com/abyssalaudio/duckem-ft-talabun-mc-retaliate)
+
+[Duckem Ft. TaLabun - Bun The System](https://www.youtube.com/watch?v=LUBsPJ66C1I)
+
+[Sick Ft. TaLabun - Virus](https://soundcloud.com/no-mad-records/sick-feat-talabun-virus)
+
+[Sick Ft. TaLabun - Virus (DyAD Remix)](https://soundcloud.com/dyad-music/sick-ft-talabun-dyad-remix-320)
+
+[Sick Ft. TaLabun - Virus (Darj Remix)](https://soundcloud.com/fatkidonfire/sick-talabun-virus-darj-remix)
+
+[Warfare Ft. TaLabun - Tribal Fury](https://soundcloud.com/warfare/tribalfury)
+
+[Warfare Ft. TaLabun - Tyrannicide](https://soundcloud.com/warfare/tyrannicide)
+
+[IBenji Ft. TaLabun - Boom](https://soundcloud.com/ibenjidub/ibenji-boom-feat-talabun-preview)
+
+[C-Side Ft. TaLabun - Wicked](https://soundcloud.com/c-sideuk/c-side-fttalabun-wicked-rinsefm-n-type-show)
+
+[Mentha & Shiva Ft. TaLabun - JUJU](https://soundcloud.com/talabun-mc/mentha-shiva-juju-ft-talabun)
+
+[Adeh Ft. TaLabun - Animality](https://www.youtube.com/watch?v=7abe25FU2g8)
+
+[Adeh Ft. TaLabun - Omnivorous](https://soundcloud.com/adeh-1/adeh-ft-talabun-mc)
+
+[Adeh Ft. TaLabun - Animality (Killeralien Remix)](https://soundcloud.com/adeh-1/adeh-ft-talabun-mc-animality-killeralien-remix)
+
+[UZZI Ft.TaLabun - Heavy Arms](https://soundcloud.com/uzzibadmen/uzzi-ft-talabun-heavy-arms)
+
+[Biome vs TaLabun MC (mix for Bass:weight)](https://soundcloud.com/talabun-mc/biome-vs-talabun-mc-mix-for-bassweight)
+
+[Duckem & Step A Side Ft. TaLabun - Сердце Темноты [Free DL]](https://soundcloud.com/darkcoalition/duckem-step-a-side-feat)
+
+[Николя Маню & TaLabun - Badmanabad](http://promodj.com/TaLabun/tracks/2536719/Nikolya_Manyu_TaLabun_Badmanabad)
+
+[TaLabun - Grimeline (Prod. by Crim)](http://promodj.com/TaLabun/tracks/2536732/TaLabun_Grimeline_prod_by_Crim)
+
+[TaLabun - intRAW](http://promodj.com/TaLabun/tracks/2997737/intRAW)
+
+**Mavado**
+
+[Busy Signal & Mavado - Badman Place (Widowmaker Remix) ](https://www.youtube.com/watch?v=HAYFrCYUKK0)
+
+[Busy Signal & Mavado 	Badman Place (Coki/Digital Mystikz Remix)](https://www.youtube.com/watch?v=vGpxU9HJZDY)
+
+[Smut - Badman Place](https://www.youtube.com/watch?v=fIMKPF4jDo4)
+
+[Mavado - Weh Dem A Do (Coki/Digital Mystikz Remix)](https://www.youtube.com/watch?v=jaZgCgb7vbQ)
+
+[Mavado - Weh Dem A Do (Coki / Digital Mystikz & Underground Ice Remix) (Truth Refix) [Dubplate]](https://www.youtube.com/watch?v=dSEDUxf9oxI)
+
+[Mavado - Dem A Talk (TMSV Remix)](https://www.youtube.com/watch?v=TDj7_uL8tlU)
+
+[Mavado - Dem A Talk (Compa Remix)](https://www.youtube.com/watch?v=imJViMSaYzA)
+
+[Mavado - Dem A Talk (Kahn Remix)](https://www.youtube.com/watch?v=n_XBhM8lzyU)
+
+[Mavado - Dem A Talk (Compa VIP Remix)](https://www.youtube.com/watch?v=jnOapFqVtRA&hd=1)
+
+[Mavado - Dem A Talk (Nanobyte Refix)](https://www.youtube.com/watch?v=7ea0W8Sn2cU)
+
+[Benton - Dem A Gassed](https://www.youtube.com/watch?v=ynMO2Ic8kl0)
+
+[Mavado - Mr Tek Weh Yuh Gyal (Compa Remix)](https://www.youtube.com/watch?v=PBOt-rYiFVc)
+
+[Mavado - Never Believe You (Nanobyte Remix)](https://www.youtube.com/watch?v=Qbj3ZcDcLz8)
+
+**Doctor**
+
+[Coki & Chefal Ft. Doctor - Stages](https://soundcloud.com/djchefal/coki-and-chefal-feat-doctor)
+
+[Cotti Ft. Doctor - Calm Down](https://soundcloud.com/thisisdoctor/cotti-doctor-calm-down-old)
+
+[Cotti Ft. Doctor, Jammer, Slickman & P Money - Calm Down (Remix) ](https://www.youtube.com/watch?v=3SSIbpBkoi8)
+
+[Cotti Ft. Doctor - Rise the temperature](https://www.youtube.com/watch?v=dgz63M1ln_0)
+
+[MRK1 Ft. Doctor - No Play Ting](https://soundcloud.com/mrk1dubstep/mrk1-feat-doctor-no-play-ting)
+
+[MRK1 Ft. Doctor - Badman](https://soundcloud.com/midication-1/mrk1-badman-ft-doctor)
+
+[MRK1 Ft. Doctor - Drop Bass](https://soundcloud.com/mrk1dubstep/mrk1-feat-doctor-drop-bass)
+
+[MRK1 Ft. Doctor - Bo](http://grooveshark.com/#!/s/Bo/4cmwkX?src=5)
+
+[MRK1 Ft. Doctor - Rapapampam](http://grooveshark.com/#!/s/Rapapampam/4cmwoH?src=5)
+
+[Megalodon & Conscious Pilot Ft. Doctor - Like This](https://soundcloud.com/thisisdoctor/doctor-megalodon-like-this)
+
+[Megalodon & Conscious Pilot Ft. Doctor - Like This (Truth Remix)](http://grooveshark.com/#!/s/Like+This+feat+Doctor+Truth+Remix/78vtRJ?src=5)
+
+[Megalodon & Conscious Pilot Ft. Doctor - Like This (Carrier's 140-110-140 Remix)](https://www.youtube.com/watch?v=7SVDYXK6-Jw)
+
+[Megalodon & Doctor - Here comes the bomb](https://www.youtube.com/watch?v=M5BQa-G22bw)
+
+[Megalodon & Doctor - Turn on mike](https://soundcloud.com/thisisdoctor/megalodon-doctor-turn-on-mike)
+
+[Megalodon & Doctor - Shellings](https://soundcloud.com/thisisdoctor/megalodon-doctor-shellings)
+
+[Megalodon & Doctor - Grenade Launcher](https://soundcloud.com/thisisdoctor/megalodon-doctor-grenade)
+
+[Doctor - G-Mode](https://soundcloud.com/thisisdoctor/doctor-g-mode)
+
+[Doctor & Supreme - My God!](https://soundcloud.com/thisisdoctor/doctor-supreme-my-god)
+
+[Stenchman Ft. Doctor - Born As a Gangsta](https://soundcloud.com/thisisdoctor/stenchman-ft-doctor-born-as-a)
+
+[Stenchman Ft. Doctor - Burning Cold](https://www.youtube.com/watch?v=f4JL1IhkjuU)
+
+[Doctor & Detzky - Great bars of fire](https://soundcloud.com/thisisdoctor/doctor-detzky-great-bars-of)
+
+[P0gman & Doctor - Burn It Dung](https://soundcloud.com/p0gman/p0gman-doctor-burn-it-dung)
+
+[P0gman & Doctor - Oh My God](https://soundcloud.com/thisisdoctor/p0gman-doctor-oh-my-god)
+
+[Doctor - Warrior (P0gman Remix)](https://soundcloud.com/thisisdoctor/doctor-warrior-p0gman-remix-out-june-10th)
+
+**Jamakabi**
+
+[Core Ft. Jamakabi - Civil War](https://www.youtube.com/watch?v=ejBTV-V977A)
+
+[Core Ft. Jamakabi - Civil War (Sleeper Remix)](https://www.youtube.com/watch?v=2sJBbNW6zIw)
+
+[Core Ft. Jamakabi - Civil War VIP](https://www.youtube.com/watch?v=mL1_4TZvenI)
+
+[Core Ft. Jamakabi - Civil War (Shredexx Remix)](https://www.youtube.com/watch?v=XwajlvhOTw8)
+
+[Standard Procedure Ft. Jamakabi - Concrete Jungle](https://www.youtube.com/watch?v=_3por17mXR0)
+
+[MRK1 Ft. Jamakabi - Deeper Than You](https://soundcloud.com/midication-1/mrk1-deeper-than-you-ft)
+
+[Balistiq Beats Ft. Jamakabi - Concrete Jungle (Yardman Riddim)](http://grooveshark.com/#!/s/Concrete+Jungle+Yardman+Riddim+feat+Jamakabi/4v02FU?src=5)
+
+**Kano**
+
+[Kano Ft. Elephant Man - Busketeer (Ghetto Yout Fi Rich) (Prod. By Benga)](https://soundcloud.com/therealkano/kano-busketeer-featuring)
+
+[Benga & Kano - Forefather](https://www.youtube.com/watch?v=5AztXQjgPk0)
+
+[Benga & Kano - Forefather (Diskonekted remix)](https://soundcloud.com/diskonekted/benga-kano-forefather)
+
+[Kano - Eastern Jam Freestyle](https://www.youtube.com/watch?v=BbDUvws_kEs)
+
+**Trigga**
+
+[Chimpo & Trigga - Gaza (Sukh Knight Remix)](https://www.youtube.com/watch?v=ogNp47oltPk)
+
+[Chimpo & Trigga - Drama (Gaza)](https://www.youtube.com/watch?v=A2Q2OhEUfM0)
+
+[MRK1 Ft. Trigga - INNA](https://www.youtube.com/watch?v=eb3ZD7AWiaw)
+
+**No Lay**
+
+[Grim Sickers Ft. No Lay - Jenga (Wen Celestial Mix)](https://soundcloud.com/w3n/grim-sickers-no-lay-jenga-wen-celestial-mix)
+
+[High Contrast Ft. Nolay - Angels And Fly (Plastician Remix)](https://soundcloud.com/lost-tapes-from-the-attic/high-contrast-feat-nolay)
+
+**Blacks**
+
+[Blacks - Hold On Wait (Coki's DMZ Refix)](https://www.youtube.com/watch?v=hcg6CmmmaPQ)
+
+[Blacks - Hold On Wait](http://youtu.be/Vm5AkiHVMq0?t=14s)
+
+[Blacks Ft. P Money - You See That](https://www.youtube.com/watch?v=NQoFu0Ihots)
+
+**T-Man**
+
+[Thelem Ft. T-Man - Bring Me Down](https://www.youtube.com/watch?v=_8yVui3z7EU)
+
+[Thelem Ft. T-man - We Ain't The Same](https://soundcloud.com/thelem/thelem-ft-t-man-we-aint-the-same)
+
+[Wayfarer & Kanjira Ft. T-Man - Potent](https://www.youtube.com/watch?v=CmbnCv8-9wE)
+
+[Thelem Ft. T-Man - Bring Me Down VIP](https://www.youtube.com/watch?v=lOgkWOJ6Bdw)
+
+**Grilza**
+
+[Gatekeeper And Grilza - Truth In The Booth](https://www.youtube.com/watch?v=A3xKt_yW4PQ)
+
+[Gatekeeper Ft. Grilza & Dread MC - Ignite](http://grooveshark.com/#!/s/Ignite/4v2MlZ?src=5)
+
+[Gatekeeper Ft. Grilza & Dread MC - Ignite (Statix Remix)](https://www.youtube.com/watch?v=z1QJRnBedB0)
+
+**RoxXxan**
+
+[RoxXxan - Boxing Ting](https://www.youtube.com/watch?v=yqbiy3riIlo)
+
+[Jakwob Ft. RoxXxan - Scare The Snare](https://www.youtube.com/watch?v=BaWUkFNIGMM)
+
+**Sizzla**
+
+[Sizzla - I'm Living (3rdeye Remix)](https://soundcloud.com/reggaeville/sizzla-im-living-3rdeye-remix)
+
+[Sizzla - One Love (Mala/Digital Mystikz Remix)](https://www.youtube.com/watch?v=LBSbbUteOKM)
+
+**Durrty Goodz**
+
+[Durrty Goodz - Axiom EP](http://www.datpiff.com/Durrty-Goods-Durrty-Goodz-Axiom-Ep-Mixtape.219288.html)
+
+[Durrty Goodz - Push It Forward (Instrumental is 'Tes La Rok - Uprise')](https://www.youtube.com/watch?v=SIEsC_2bKPA)
+
+[Starkey Ft. Durrty Goodz - Gutter Music](https://www.youtube.com/watch?v=w4J7jLohTvc)
+
+[Blackdown Ft. Durrty Goodz - Concrete Streets](http://grooveshark.com/#!/s/Concrete+Streets+featuring+Durrty+Goodz/2sngB1?src=5)
+
+[Durrty Goodz - This Is What They Want](https://www.youtube.com/watch?v=tOl7jsBGkKU)
+
+[Durrty Goodz - Upset Me](https://www.youtube.com/watch?v=F-S-N0zplko)
+
+**Rider Shafique**
+
+[Author Ft. Rider Shafique - Keep Moving](https://soundcloud.com/j-sparrow/author-ft-rider-shafique-keep)
+
+[Baobinga & I.D Ft. Rider Shafique - Gun Talk (Kahn remix)](https://soundcloud.com/buildrecordings/baobinga-i-d-ft-rider-shafique)
+
+**Dizzee Rascal**
+
+[Skream Ft. Dizzee Rascal - Midnight Request Line](https://www.youtube.com/watch?v=-pU1B3vX7qA)
+
+[Dizzee Rascal - Respect Me (Dj Wonder - What)](https://www.youtube.com/watch?v=b7u115Fxr4U)
+
+**Merky Ace**
+
+[Merky Ace - 1 Spliff (spliff dub remix by Sukh Knight)](https://www.youtube.com/watch?v=NAeB1AIwVJw)
+
+[Starkey Ft. Merky Ace & Kozzie - PC](https://soundcloud.com/starkbot/pc-ft-merky-ace-kozzie)
+
+[Merky Ace - Greaze (Pote's Smash N Grab Remix)](https://www.youtube.com/watch?v=C1KIklt23gQ)
+
+[Megalodon Ft. Merky Ace - Yo (Remix)](https://soundcloud.com/megalodon/megalodon-yo-remix)
+
+**Warrior Queen**
+
+[Skream Ft. Warrior Queen - Check It](https://www.youtube.com/watch?v=2PgbH3nKUTA)
+
+[Skream Ft. Warrior Queen - Take time](https://www.youtube.com/watch?v=OfPQMK4BP5Q)
+
+[The Bug Ft. Warrior Queen - Poison Dart](https://www.youtube.com/watch?v=1lGgJ0Xz9bc)
+
+[The Bug Ft. Warrior Queen - Insane](https://www.youtube.com/watch?v=2_PZ4-7C3RQ)
+
+[The Bug Ft. Warrior Queen - Fuck You](https://soundcloud.com/ninja-tune/the-bug-fuck-you-feat/s-6bJTm)
+
+[Vex'd Ft. Warrior Queen - Take Time Out](https://www.youtube.com/watch?v=TEuuA8Ca6rw)
+
+**Rival**
+
+[Zha Ft. Rival - Warp](https://www.youtube.com/watch?v=cjD3eyGr3_8)
+
+[Rival - Headshot Season (ENiGMA Dubz Remix)](https://soundcloud.com/enigmadubz/rival-headshot-season-enigma)
+
+**Foreign Beggars**
+
+[Foreign Beggars - Flying To Mars (Prod. By Alix Perez)](https://www.youtube.com/watch?v=zgWApfPXvXw)
+
+[Foreign Beggars - Flying To Mars (Ruckspin & Medison Remix)](https://www.youtube.com/watch?v=rnhqN8qxMpU)
+
+[Foreign Beggars Ft. Alix Perez - LDN](https://www.youtube.com/watch?v=6Y3GIxRlT6s)
+
+**Juiceman**
+
+[El-B Ft. Juiceman - Buck & Bury](https://www.youtube.com/watch?v=3ZiAL0w1R5g)
+
+[El-B Ft. Juiceman - Buck & Bury (Tunnidge Remix)](https://soundcloud.com/tunnidge/el-b-buck-bury-feat-juiceman)
+
+[El-B Ft. Juiceman - Buck & Bury (ENiGMA Dubz Mix)](https://soundcloud.com/enigmadubz/el-b-ft-juiceman-buck-bury)
+
+[El-B Ft. Juiceman - Buck & Bury (Soloman Remix)](https://soundcloud.com/solomandj/buck-n-bury)
+
+**Einstein**
+
+[Noah D Ft. Einstein - Killing Time](https://www.youtube.com/watch?v=8xZ3XnLXGWY)
+
+[Noah D Ft. Einstein & Bounty Killer - Tell Dem](https://www.youtube.com/watch?v=Gx6wkaJ5iYM)
+
+**Badness**
+
+[Cotti Ft. Badness - Stand Mi Ground](https://www.youtube.com/watch?v=slpUUX4rBAs)
+
+[Cotti Ft. Badness - Teenwolf](https://www.youtube.com/watch?v=uhIi5iW_6WM)
+
+[Balistiq Beats Ft. Badness - Record Breaker (Yardman Riddim)](http://grooveshark.com/#!/s/Record+Breaker+Yardman+Riddim+feat+Badness/4v02qR?src=5)
+
+**Nasty Jack**
+
+[Nasty Jack - One Spliff a Day (Zomby - Spliff Dub)](https://www.youtube.com/watch?v=kE2ogsrvaXg)
+
+[Loefah & N.A.S.T.Y. Crew - Lights (SE25 Mix)](https://www.youtube.com/watch?v=AuMXfISuUzw)
+
+**Inja**
+
+[Yanneck & Remo Ft. Inja - Laters later [Alouette Street records 2011]](http://alouettestreet.bandcamp.com/track/laters-later)
+
+[Edsik & Inja - Judgment](http://alouettestreet.bandcamp.com/track/judgment-3)
+
+**Tempa T**
+
+[Tempa T - Next Hype (Ashburner Remix)](https://www.youtube.com/watch?v=HKUFZ06Fzic&hd=1)
+
+[Tempa T - Say It Right Now (Kahn Remix)](https://soundcloud.com/kahn/tempa-t-say-it-right-now-kahn)
+
+[Tempa T - Next Hype (DVA Vocal Remix)](https://www.youtube.com/watch?v=riiOTDZoSGo)
+
+[Tempa T - Next Hype (Plastician Vocal Remix)](http://grooveshark.com/#!/s/Next+Hype+Plastician+Vocal+Remix/2F9HVm?src=5)
+
+[Tempa T - Next Hype (Zha Remix)](https://www.youtube.com/watch?v=NhPVq9HYuJ0)
+
+**Lethal Bizzle**
+
+[Lethal Bizzle - Against All Oddz (Prod. by Plastician)](https://www.youtube.com/watch?v=afEIXW5b1xg)
+
+[Lethal Bizzle & Fire Camp Vs Benga - Shut Up (Benga - 26 Basslines)](https://www.youtube.com/watch?v=fssPvRj0zmo)
+
+**Scrufizzer**
+
+[Soundgirl Ft. Harry Shotta & Scrufizzer - I'm a Fool (True Tiger Remix)](https://www.youtube.com/watch?v=0iJ2F_5JNxg)
+
+[True Tiger Ft. Scrufizzer - Put Your Bets On](https://soundcloud.com/truetiger/put-your-bets-on-true-tiger-ft)
+
+[Ed Sheeran - You Need Me (True Tiger Remix ft. Dot Rotten & Scrufizzer)](https://www.youtube.com/watch?v=Z3rv46h5JEw)
+
+**Buggsy**
+
+[Joker Ft. Buggsy, Shadz, Scarz & Double - Back in the days](https://www.youtube.com/watch?v=Q4LWUYfuraQ)
+
+[Joker Ft. Buggsy, Shadz, Scarz & Double - Back in the days (Kahn Remix)](https://www.youtube.com/watch?v=aO-UPyl_X_w)
+
+[Buggsy & Joker- FreeFlow](https://soundcloud.com/bugnum1/buggsy-joker-freeflow)
+
+[Buggsy - Freeflow 2 (Prod. Joker)](https://soundcloud.com/bugnum1/buggsy-freeflow-2-joker)
+
+[Buggsy & Joker - Music (4am)](https://soundcloud.com/bugnum1/buggsy-joker-music-4am)
+
+[Jakes & Joker Ft. Buggsy & Scarz - 3K Lane](https://www.youtube.com/watch?v=KCEP4Xf5teg)
+
+[Buggsy - I Know I, Know You (Gemmy Mix)](http://bugnum1.bandcamp.com/track/buggsy-i-know-i-know-you-gemmy-mix)
+
+[Skitz Ft. Buggsy - Born Inna System (RSD Remix)](https://www.youtube.com/watch?v=x9o7FY2syng)
+
+**Big H**
+
+[Big H & 9 Milli Major spitting over 'Zomby - Spliff Dub (Sukh Knight Remix)'](https://www.youtube.com/watch?v=fO7OLn-dONc)
+
+[Milli Major Ft. Big H - Murder Request](https://www.youtube.com/watch?v=nSEPEIa2nMo)
+
+**Sox**
+
+[Sox - I'm Not Stupid](https://www.youtube.com/watch?v=nQeEpTRJHxs)
+
+[Sox, Webster & Brutal (Back In Full Force) - Superstar](https://www.youtube.com/watch?v=T40A7tkqFYk)
+
+**Skepta**
+
+[Plastician Ft. Skepta - Intensive Snare](https://www.youtube.com/watch?v=b1lkygePKHo)
+
+[Skream Ft. Skepta & Jammer - Midnight Request Line](https://www.youtube.com/watch?v=cYsTKo4wjm0)
+
+[Skepta & Plastician Rinse FM 2006](https://www.youtube.com/watch?v=S3lksLG0EiA)
+
+[Cotti & Coki Ft. 2Nice, Badness, Lil Nasty, Mr Party & Skepta - Nitemare](https://www.youtube.com/watch?v=HgZEKEaKbo8)
+
+[Plastician Ft. Chronik, Skepta, Frisco, Tempa T & Escobar - Real Things](https://soundcloud.com/terrorhythm/05-plastician-real-things)
+
+[Skepta - Bad Boy (Skream Remix)](https://www.youtube.com/watch?v=WqcnyMiBcOs)
+
+[Skepta - Amnesia (Jack Sparrow Remix)](https://www.youtube.com/watch?v=jKmVPUsSqFA)
+
+[Plastician Ft. Skepta & Jammer - Japan](https://www.youtube.com/watch?v=4kAXQ_8snu4)
+
+**Others**
+
+[Frisco - Darkside (Prod By Semothy Jones)](https://www.youtube.com/watch?v=ZeH5rBORzv0)
+
+[Plastician Ft. Shizzle, Fresh & Napper - Cha Vocal](https://www.youtube.com/watch?v=yqYkQPenGug)
+
+[Mark One Ft. JSD - Stand Up](http://grooveshark.com/#!/s/Stand+Up+Mark+One+and+JSD/3PyuIq?src=5)
+
+[HeavyFeet Ft. DRS - Dirty & Stinking](https://www.youtube.com/watch?v=HuQU2XYYHNk)
+
+[MANZY P - dubstep freestyle by mc HAZARD ](https://www.youtube.com/watch?v=GGqItoBtstk)
+
+[Author Ft. Jehst & Stig Of The Dump - In the sky](https://www.youtube.com/watch?v=_iqJjUoJnbE)
+
+[Distance Ft. Crazy D - Worries Again](https://www.youtube.com/watch?v=XnOCyiQaOBs)
+
+[Skream Ft. Murs - 8 Bit Baby](https://www.youtube.com/watch?v=Fy-OIPMilWo)
+
+[MONSTA Ft. Mr. Key - Space Raiders](https://www.youtube.com/watch?v=8unyc4eEH7o)
+
+[Crazy Titch - Singalong (Benton Remix)](https://soundcloud.com/hedmuk/crazy-titch-singalong-benton)
+
+[Terror Danjah Ft. Mz Bratt & Bruza - Give It To 'Em ](https://www.youtube.com/watch?v=epRUPWWIBvA)
+
+[Landslide Vs. Slaughter mob - Splurt (Skream Remix)](https://www.youtube.com/watch?v=UQ-IPkCQm-I)
+
+[My Nu Leng & Pasteman Ft. Karizma - 2Two's ](https://www.youtube.com/watch?v=BbyYBjV7UgE)
+
+[Mungo's Hi Fi Ft. Charlie P - Rules of the Dance Ft. (Kahn Remix) ](https://www.youtube.com/watch?v=66muG40NZYY)
+
+[Megalodon Ft. Gravity - Next Level](https://www.youtube.com/watch?v=gG6gMl_GVu8)
+
+[Dread MC - Trippin (Jakes Remix)](https://www.youtube.com/watch?v=cSXPu4lucok)
+ 
+[Moody Good Ft. Big Narstie - Ziambey](https://soundcloud.com/moodygood/ziambey-feat-big-narstie)
+ 
+[Sunchase & Nickbee Ft. Codebreaker & Sense - Tongue Lash](https://www.youtube.com/watch?v=ppYVz7i6is8)
+ 
+[Enigma Dubz Ft. Trilla & Screama - We Make It Work](https://www.youtube.com/watch?v=a9kWP0tmQcQ)
+ 
+[Prysm, Toast Face, Hyper MC - Ego (Distantt Remix)](https://www.youtube.com/watch?v=KeGvDBGe5Rs)
+ 
+[Stagga Ft. Joe Blow - Acidicts Remix](https://www.youtube.com/watch?v=hMZMD2YQTcs)
+ 
+[Nika D Ft. DJ Absurd - Felt the Need (MRK1 Vocal Remix)](https://www.youtube.com/watch?v=bbECiCr3F7I)
+ 
+[Nitroglycerine Ft. Dialect and Asher don - Sarantis (MRK1 RMX)](https://www.youtube.com/watch?v=J4N7Elmbh2Q)
+ 
+[Se Fire - Steppa (Fused Forces Remix)](https://soundcloud.com/durkledisco/se-fire-steppa-fused-forces)
+ 
+[Alpha Steppa Ft. Lutan Fyah - Two Sacred Swords (DJ Madd Remix)](https://www.youtube.com/watch?v=QkR0-jVgcUE)
+ 
+[Loadstar Ft. Benny Banks - Black & White (Official Video)](https://www.youtube.com/watch?v=dhHrdDYl1Mg)
+
+[Admiral Bailey - Jump Up (Terror Danjah Remix)](https://www.youtube.com/watch?v=ixdjZb2sSS8)
+
+[Yellowman - Zungguzugguguzungguzeng (Horsepower Productions Remix)](https://www.youtube.com/watch?v=Q5odwnUa8ic)
+
+[Gappy Ranks - Stinkin' Rich (Tmsv Remix)](https://www.youtube.com/watch?v=9-2bGHrdD50)
+    
+[Gyptian - Nah Let Go (L.D. Remix)](https://play.spotify.com/track/3RH62dGxfuU62KKLTAhZRB?play=true&utm_source=open.spotify.com&utm_medium=open)
+    
+[Pampidoo - Synthesizer Voice (Goth-Trad Remix)](https://www.youtube.com/watch?v=XzRJO8jkFlY)
+    
+[Vybz Kartel - Emergency (Coki/Digital Mystikz Remix)](https://www.youtube.com/watch?v=l7gMouJYoxM)
+    
+[Junior Cat - Caan Eat Mi Out (Cluekid Remix)](https://www.youtube.com/watch?v=XRfHAK1JD9I)
+    
+[QQ - Tek It To Dem - Kalbata Remix](https://www.youtube.com/watch?v=VzgR_zNRrv0)
+    
+[Barrington Levy - Here I Come (Kromestar Remix)](https://www.youtube.com/watch?v=jxBneptKT4U)
+
+[Johnny Osbourne - Fally Ranking (V.I.V.E.K. Remix)](https://www.youtube.com/watch?v=LuLp1_Hb8qI)
+
+[Strikez & Digital - Road that Never Ends](https://www.youtube.com/watch?v=OwR4sv6t_rQ)
+
+[Magnetic Man Ft. Ms Dynamite - Fire](https://www.youtube.com/watch?v=ECuRBp2FbmI)
+
+[The Bug Ft. Manga - Function](https://soundcloud.com/ninja-tune/the-bug-function-feat-manga-2/)
+
+[J:Kenzo Ft. Collinjah - Straight Defeat](https://soundcloud.com/mixmag-1/premiere-jkenzo-straight-defeat)
+
+[Outerdub Ft. Nizam - The Forecast](https://www.youtube.com/watch?v=LS30KZZYGFo)
+
+[Shabba Ranks - Give Dem (Sub Basics remix)](https://www.youtube.com/watch?v=VQ9nJFk0nAo)
+
+[Kozzie - Back Again](https://www.youtube.com/watch?v=iwtG4_o56F8)
+
+[Coki & Cotti Ft. Mr. Party - Groove On](https://www.youtube.com/watch?v=YMr7qoZQINY)
+
+[Cotti Ft. 2Nice - My Lady](https://www.youtube.com/watch?v=iB8KNLWxXGo)
+
+[Euby Ft. Cotti, Crazy D, Mr. Party, iRah - Mash A Set](https://www.youtube.com/watch?v=dHp6-k1P8AU)
+
+[Cotti Ft. Ashman, Big Narstie, Breezy, Goldielocks & Mega.M - The Show](https://www.youtube.com/watch?v=p3EASI1U4W8)
+
+[Joker Ft. Ghetts, Lil Nasty & Shadz - Back In The Days Remix](https://www.youtube.com/watch?v=1yU_DgRGhcY)
+
+[Snoop Dogg x True Tiger - Be Like Me](https://www.youtube.com/watch?v=bDBAoa7V69w)
+
+[Starkey Ft. Coco & Shinobi - Anyone](https://soundcloud.com/smog/starkey-anyone-ft-coco-shinobi)
+
+[Beenie Man - King of the Dancehall (Pawn Remix)](https://soundcloud.com/pawnsound/beenie-man-king-of-the-dancehall-pawn-remix)
+
+[CAS - You Might Be Scared](https://www.youtube.com/watch?v=CSXIi6i-xzU)
+
+[Benton & N-Type Ft. Jendor - Smash That VIP](https://soundcloud.com/n-type/benton-n-type-smash-that-v-i-p)
+
+[Majestic - Japan Freestyle](https://www.youtube.com/watch?v=lN13MEpFS-o)
+
+
+
