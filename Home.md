@@ -148,6 +148,20 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Noah D Ft. Einstein & Bounty Killer - Tell Dem](https://www.youtube.com/watch?v=Gx6wkaJ5iYM)
 
+**Fiasqo**
+
+[Fiasqo - Zombie Freestyle](https://soundcloud.com/fiasqo1/zombie-freestyle-darx-fiasqo)
+
+[Fiasqo - Lyrical Heat](https://www.youtube.com/watch?v=0ypr2u6XmfU)
+
+[Fiasqo - Tattoo Sessions Freestyle](https://www.youtube.com/watch?v=7izxQPrd7m0)
+
+[Fiasqo - Showerdown](https://www.youtube.com/watch?v=9SNUhYUuloE)
+
+[Deadly & Fiasqo - Flipout](https://soundcloud.com/fiasqo1/deadly-fiasqo-flipout)
+
+[Darx Ft. Many MCs - 8 Bar Statement](https://soundcloud.com/fiasqo1/8bar-statment)
+
 **Flowdan**
 
 [The Bug Ft. Killa P & Flowdan - Skeng](https://www.youtube.com/watch?v=MfP20D_V0Zg)
