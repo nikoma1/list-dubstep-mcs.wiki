@@ -70,6 +70,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Devilman Ft. Mayhem - In A clash](https://www.youtube.com/watch?v=IOpuzHHjqjI)
 
+[Devilman - Suzie Made Me Do It (SkinzzMann Remix)](https://soundcloud.com/milc/devilman-suzie-made-me-do-it)
+
+[Devilman & Pakin - Japanese Grime Link Up](https://www.youtube.com/watch?v=6A03ZVbBlBs)
+
 **Dizzee Rascal**
 
 [Skream Ft. Dizzee Rascal - Midnight Request Line](https://www.youtube.com/watch?v=-pU1B3vX7qA)
@@ -274,7 +278,11 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Skream Ft. JME - Tapped](https://www.youtube.com/watch?v=4ggpN_5HZ2A)
 
+[JME - If You Don't Know](https://www.youtube.com/watch?v=vavAaFUPVp0)
+
 [JME - If You Don't Know (Bukez Finezt Remix)](https://www.youtube.com/watch?v=MOYsD3bC8ik)
+
+[JME - If You Don't Know (Darx Refix)](https://www.youtube.com/watch?v=m8pXNhSsrys)
 
 [JME - Ghetto Superstar (Prod. Plastician)](https://www.youtube.com/watch?v=tLSOwPhzb5s)
 
@@ -507,6 +515,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [High Contrast Ft. Nolay - Angels And Fly (Plastician Remix)](https://soundcloud.com/lost-tapes-from-the-attic/high-contrast-feat-nolay)
 
+**Pakin**
+
+[Pakin - Wunsen Media Freestyle](https://www.youtube.com/watch?v=XAH4I27lS7M)
+
+[Pakin - Pyro](https://soundcloud.com/knowledge-is-power-promo/pakin-pyro-prod-by-meenz-mp3)
+
 **P Money**
 
 [Marco Del Horno v Swerve Ft. P Money - Ho! Riddim](https://www.youtube.com/watch?v=EYBn7canZWg)
@@ -694,6 +708,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [TaLabun - Grimeline (Prod. by Crim)](http://promodj.com/TaLabun/tracks/2536732/TaLabun_Grimeline_prod_by_Crim)
 
 [TaLabun - intRAW](http://promodj.com/TaLabun/tracks/2997737/intRAW)
+
+[Vowid Ft. TaLabun - The Ritual](https://fatkidonfire.bandcamp.com/track/vowid-ft-talabun-mc-the-ritual)
 
 **Tempa T**
 
