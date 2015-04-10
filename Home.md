@@ -1,4 +1,4 @@
-This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want to some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions!
+This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions!
 
 **Badness**
 
