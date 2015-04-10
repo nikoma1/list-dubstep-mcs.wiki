@@ -1,4 +1,4 @@
-This is a list of dubstep (or dubsteppy grime) with MCs spitting, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions!
+This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions!
 
 **Badness**
 
@@ -261,6 +261,38 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Yanneck & Remo Ft. Inja - Laters later](http://alouettestreet.bandcamp.com/track/laters-later)
 
 [Edsik & Inja - Judgment](http://alouettestreet.bandcamp.com/track/judgment-3)
+
+**Ill Chill**
+
+[Truth Ft. Ill Chill - Undeniable](https://soundcloud.com/truthdubstep/truth-ft-ill-chill-undeniable)
+
+[Truth Ft. Ill Chill - Undeniable (Durandal Remix)](https://soundcloud.com/durandalmusic/truth-undeniable-feat-ill-chill-durandal-remix-free-wav-dl)
+
+[Truth Ft. Ill Chill - Undeniable (Synth Ethics Remix)](https://soundcloud.com/synthethics/truth-undeniable-ftill-chill-synthethics-remix-clip)
+
+[Truth Ft. Ill Chill - Undeniable (Sqz Me Remix)](https://sqzmemusic.bandcamp.com/track/truth-x-ill-chill-undeniable-sqz-me-remix)
+
+[Vaun & Ill Chill - Knowledge](https://mindstepmusic.bandcamp.com/track/knowledge)
+
+[Mesck x Living Proof Ft. Ill Chill - Codebreaker](https://www.youtube.com/watch?v=YGAZxOgRF_Y&hd=1)
+
+[Kloak x Ill Chill - Fallout](https://www.youtube.com/watch?v=YWLCOV6V5dY)
+
+[Kloak x Ill Chill - Fallout (Mesck Remix)](https://www.youtube.com/watch?v=uu_JmCswfYc)
+
+[Kloak x Ill Chill - Livin' For the City ](https://www.youtube.com/watch?v=gHvzZ2VAxF8)
+
+[Turner Ft. Ill Chill - No Future](https://soundcloud.com/turner_cella/turner-no-future-feat-ill)
+
+[Sqz Me Ft. Ill Chill - Crush It](https://www.youtube.com/watch?v=kpyZOSBP10E)
+
+[Subex & Morrison Ft. Ill Chill - Back To Business](https://soundcloud.com/subexdubz/subex-morrison-ftill-chill-back-to-business-1)
+
+[Pavarotti Ft. Ill Chill - Tiger Claw](https://soundcloud.com/pavarotti/pavarotti-tiger-claw-feat-ill-chill-rinse-fr-clip-from-paris-bass-society-show)
+
+[Truth Ft. Ill Chill & Lelijveld - Broken](https://soundcloud.com/keepdeep/truth-broken-ft-ill-chill-lelijveld-edmcom-premiere)
+
+[Demon Ft. Ill Chill - Momentary](https://www.youtube.com/watch?v=mzsd4XuDiWM)
 
 **Jamakabi**
 
@@ -743,6 +775,22 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Tempa T - Next Hype (Zha Remix)](https://www.youtube.com/watch?v=NhPVq9HYuJ0)
 
+**The Spaceape**
+
+[Kode9 & The Spaceape - Memories Of The Future](http://www.discogs.com/Kode9-Spaceape-The-Memories-Of-The-Future/master/103371)
+
+[Kode9 & The Spaceape - Black Sun](http://www.discogs.com/Kode9-Spaceape-The-Black-Sun/release/2829501)
+
+[Kode9 & The Spaceape - Killing Season](http://www.discogs.com/Kode9-Space-Ape-Killing-Season/release/6224674)
+
+[Kode9 & The Spaceape - Stalker](https://www.youtube.com/watch?v=tOrFHNcfSr0)
+
+[Kode9 & The Spaceape - Konfusion](https://www.youtube.com/watch?v=UVoQnpraMtw)
+
+[Kode9 & The Spaceape - Fukkaz](https://www.youtube.com/watch?v=nQSv2CQssXI)
+
+[The Bug & The Spaceape - Fuckaz](https://www.youtube.com/watch?v=YcYBx6WZJvo)
+
 **Trigga**
 
 [Chimpo & Trigga - Gaza (Sukh Knight Remix)](https://www.youtube.com/watch?v=ogNp47oltPk)
@@ -931,3 +979,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Scumfam - 3rd phase (Darx Refix)](https://www.youtube.com/watch?v=7lDOdH5-Fo4)
 
 [Discarda - Rhyme On (Darx Refix)](https://www.youtube.com/watch?v=-9jkpFk_tc0)
+
+[DubApes Ft. Kinetikal - Alteration](https://www.youtube.com/watch?v=f5U4cnK6yCg)
+
+[Shackleton & Vengeance Tenfold](https://www.youtube.com/watch?v=-4A_3FpACxc)
