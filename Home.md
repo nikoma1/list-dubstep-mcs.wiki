@@ -659,7 +659,9 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Sox - I'm Not Stupid](https://www.youtube.com/watch?v=nQeEpTRJHxs)
 
-[Sox, Webster & Brutal (Back In Full Force) - Superstar](https://www.youtube.com/watch?v=T40A7tkqFYk)
+[Sox, Webster & Brutal (Full Force ENT) - Superstar](https://www.youtube.com/watch?v=T40A7tkqFYk)
+
+[Full Force ENT - HD 1080p](https://www.youtube.com/watch?v=berwFah_5Vc)
 
 **T-Man**
 
