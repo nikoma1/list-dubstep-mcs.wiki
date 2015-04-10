@@ -34,6 +34,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Blacks Ft. P Money - You See That](https://www.youtube.com/watch?v=NQoFu0Ihots)
 
+**Breeza**
+
+[Breeza - Banging Don (Darx Refix)](https://www.youtube.com/watch?v=9MJ-AxeqoBA)
+
+[Breeza - Big Piff](https://www.youtube.com/watch?v=zrGnTl4qKiQ)
+
 **Buggsy**
 
 [Joker Ft. Buggsy, Shadz, Scarz & Double - Back in the days](https://www.youtube.com/watch?v=Q4LWUYfuraQ)
@@ -73,6 +79,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Devilman - Suzie Made Me Do It (SkinzzMann Remix)](https://soundcloud.com/milc/devilman-suzie-made-me-do-it)
 
 [Devilman & Pakin - Japanese Grime Link Up](https://www.youtube.com/watch?v=6A03ZVbBlBs)
+
+[Devilman - Winterseason Sprayout](https://www.youtube.com/watch?v=Wlh9PoU4pJg)
+
+[Badness & Devilman - Criminal Animal (Darx Refix)](https://www.youtube.com/watch?v=H1Q-cfEe9dc)
 
 **Dizzee Rascal**
 
@@ -239,6 +249,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Gatekeeper Ft. Grilza & Dread MC - Ignite](http://grooveshark.com/#!/s/Ignite/4v2MlZ?src=5)
 
 [Gatekeeper Ft. Grilza & Dread MC - Ignite (Statix Remix)](https://www.youtube.com/watch?v=z1QJRnBedB0)
+
+**Hitman**
+
+[Hitman - Summer season sprayout](https://www.youtube.com/watch?v=4B6mp44SFtA)
+
+[Hitman - Ding Dong (Darx Refix)](https://www.youtube.com/watch?v=c8WGl8eNRkM)
 
 **Inja**
 
@@ -464,6 +480,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Merky Ace - Greaze (Pote's Smash N Grab Remix)](https://www.youtube.com/watch?v=C1KIklt23gQ)
 
 [Megalodon Ft. Merky Ace - Yo (Remix)](https://soundcloud.com/megalodon/megalodon-yo-remix)
+
+[Merky Ace - Greaze (Darx Refix)](https://www.youtube.com/watch?v=bJ6CiakeWkY)
 
 **Nasty Jack**
 
@@ -907,3 +925,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Majestic - Japan Freestyle](https://www.youtube.com/watch?v=lN13MEpFS-o)
 
 [Rook - Drop In](https://www.youtube.com/watch?v=d_KFQYZlLdM)
+
+[Scumfam - 3rd phase (Darx Refix)](https://www.youtube.com/watch?v=7lDOdH5-Fo4)
+
+[Discarda - Rhyme On (Darx Refix)](https://www.youtube.com/watch?v=-9jkpFk_tc0)
