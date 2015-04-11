@@ -238,6 +238,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Foreign Beggars Ft. Alix Perez - LDN](https://www.youtube.com/watch?v=6Y3GIxRlT6s)
 
+[Foreign Beggars & Chasing Shadows- Typhoon](https://soundcloud.com/foreignbeggars/1-foreign-beggars-feat-chasing-shadows-typhoon)
+
 **Grilza**
 
 [Gatekeeper And Grilza - Truth In The Booth](https://www.youtube.com/watch?v=A3xKt_yW4PQ)
