@@ -1,4 +1,4 @@
-This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions!
+This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions! There probably shouldn't be any brostep (but sometimes it's hard to decide what's tearout and what's brostep).
 
 **Badness**
 
