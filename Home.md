@@ -132,19 +132,9 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Doctor - G-Mode](https://soundcloud.com/thisisdoctor/doctor-g-mode)
 
-[Doctor & Supreme - My God!](https://soundcloud.com/thisisdoctor/doctor-supreme-my-god)
-
 [Stenchman Ft. Doctor - Born As a Gangsta](https://soundcloud.com/thisisdoctor/stenchman-ft-doctor-born-as-a)
 
 [Stenchman Ft. Doctor - Burning Cold](https://www.youtube.com/watch?v=f4JL1IhkjuU)
-
-[Doctor & Detzky - Great bars of fire](https://soundcloud.com/thisisdoctor/doctor-detzky-great-bars-of)
-
-[P0gman & Doctor - Burn It Dung](https://soundcloud.com/p0gman/p0gman-doctor-burn-it-dung)
-
-[P0gman & Doctor - Oh My God](https://soundcloud.com/thisisdoctor/p0gman-doctor-oh-my-god)
-
-[Doctor - Warrior (P0gman Remix)](https://soundcloud.com/thisisdoctor/doctor-warrior-p0gman-remix-out-june-10th)
 
 **Durrty Goodz**
 
