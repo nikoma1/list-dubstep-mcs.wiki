@@ -356,6 +356,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [El-B Ft. Juiceman - Buck & Bury (Soloman Remix)](https://soundcloud.com/solomandj/buck-n-bury)
 
+[J:Kenzo Ft. Juiceman - Urban Gorilla](https://soundcloud.com/data-transmission/jkenzo-feat-juiceman-urban-gorilla)
+
 **Kano**
 
 [Kano Ft. Elephant Man - Busketeer (Ghetto Yout Fi Rich) (Prod. By Benga)](https://soundcloud.com/therealkano/kano-busketeer-featuring)
