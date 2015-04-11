@@ -663,8 +663,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 **Scrufizzer**
 
-[Soundgirl Ft. Harry Shotta & Scrufizzer - I'm a Fool (True Tiger Remix)](https://www.youtube.com/watch?v=0iJ2F_5JNxg)
-
 [True Tiger Ft. Scrufizzer - Put Your Bets On](https://soundcloud.com/truetiger/put-your-bets-on-true-tiger-ft)
 
 [Ed Sheeran - You Need Me (True Tiger Remix ft. Dot Rotten & Scrufizzer)](https://www.youtube.com/watch?v=Z3rv46h5JEw)
