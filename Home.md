@@ -400,14 +400,11 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Balistiq Beats Ft. Killa P - Wickedest Ting (Yardman Riddim) [Keysound Recordings 2011]](http://grooveshark.com/#!/s/Wickedest+Ting+Yardman+Riddim+feat+Killa+P/4v01ZZ?src=5)
 
-[Killa P x P0gman - Panty Drop](https://soundcloud.com/killa-p-music/killa-p-x-p0gman-panty-drop)
-
 **Lethal Bizzle**
 
 [Lethal Bizzle - Against All Oddz (Prod. by Plastician)](https://www.youtube.com/watch?v=afEIXW5b1xg)
 
 [Lethal Bizzle & Fire Camp Vs Benga - Shut Up (Benga - 26 Basslines)](https://www.youtube.com/watch?v=fssPvRj0zmo)
-
 
 **M.I.K**
 
