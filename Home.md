@@ -58,6 +58,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Skitz Ft. Buggsy - Born Inna System (RSD Remix)](https://www.youtube.com/watch?v=x9o7FY2syng)
 
+**Collinjah**
+
+[J:Kenzo Ft. Collinjah - Straight Defeat](https://soundcloud.com/mixmag-1/premiere-jkenzo-straight-defeat)
+
+[J:Kenzo Ft. Collinjah - Straight Defeat (Caspa Remix)](https://www.youtube.com/watch?v=VGz9X327FD0)
+
 **Devilman AKA D-E-Velopment**
 
 [Devilman on 'Benga - Evolution'](https://www.youtube.com/watch?v=L-sL0n2BdfQ)
@@ -945,8 +951,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Magnetic Man Ft. Ms Dynamite - Fire](https://www.youtube.com/watch?v=ECuRBp2FbmI)
 
 [The Bug Ft. Manga - Function](https://soundcloud.com/ninja-tune/the-bug-function-feat-manga-2/)
-
-[J:Kenzo Ft. Collinjah - Straight Defeat](https://soundcloud.com/mixmag-1/premiere-jkenzo-straight-defeat)
 
 [Outerdub Ft. Nizam - The Forecast](https://www.youtube.com/watch?v=LS30KZZYGFo)
 
