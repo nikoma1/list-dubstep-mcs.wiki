@@ -338,7 +338,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Meridian Dan Ft. Big H & JME - German Whip (Truth Remix)](https://soundcloud.com/truthdubstep/german-whip-truth-remix-free-dowlnoad)
 
-[Commodo & JME - Shift](https://www.youtube.com/watch?v=VXCpfZh1w6Q)
+[Commodo & JME - Shift](https://www.youtube.com/watch?v=omEaWyd5f2I)
 
 [JME & Tempz - CD is DEAD (Oneman Remix)](https://www.youtube.com/watch?v=-Abp2sPTwpI)
 
