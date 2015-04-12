@@ -812,6 +812,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Dark Tantrums Ft. Trim - Notice Now](https://soundcloud.com/dark_tantrums/dark-tantrums-notice-now-ft)
 
+[Trim - Notice Now (Anex Remix)](https://www.youtube.com/watch?v=neKv3kDAEFo)
+
 [Starkey Ft. Trim - DPMO](https://soundcloud.com/slit-jockey-records/starkey-dpmo-ft-trim)
 
 
