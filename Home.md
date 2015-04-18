@@ -296,7 +296,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 **Izzie Gibbs**
 
-[Izzie Gibbs x SkinzzMan - Blacked Out EP](http://sbtv.co.uk/read/features/thelowdown-skinzmann-x-izzie-gibbs-blacked-out-ep-exclusive/)
+[Izzie Gibbs x SkinzMann - Blacked Out EP](http://sbtv.co.uk/read/features/thelowdown-skinzmann-x-izzie-gibbs-blacked-out-ep-exclusive/)
 
 **Jamakabi**
 
@@ -608,6 +608,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Sukh Knight Ft. OGz - 6 Million Ways To Die/Up in smoke](https://www.youtube.com/watch?v=a3hqRctx9ok)
 
+[Sukh Knight & OGz - Shutdown](https://soundcloud.com/sukhknight/sukh-knight-ogz-p-money-little)
+
 **Rider Shafique**
 
 [Author Ft. Rider Shafique - Keep Moving](https://soundcloud.com/j-sparrow/author-ft-rider-shafique-keep)
@@ -820,6 +822,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Starkey Ft. Trim - DPMO](https://soundcloud.com/slit-jockey-records/starkey-dpmo-ft-trim)
 
+[Trim & Roachee spitting over 'Mark One - Slow Down'](https://www.youtube.com/watch?v=1iFKj0k82kE)
 
 **Virus Syndicate**
 
