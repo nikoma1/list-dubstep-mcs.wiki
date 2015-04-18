@@ -294,6 +294,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Demon Ft. Ill Chill - Momentary](https://www.youtube.com/watch?v=mzsd4XuDiWM)
 
+**Izzie Gibbs**
+
+[Izzie Gibbs x SkinzzMan - Blacked Out EP](http://sbtv.co.uk/read/features/thelowdown-skinzmann-x-izzie-gibbs-blacked-out-ep-exclusive/)
+
 **Jamakabi**
 
 [Core Ft. Jamakabi - Civil War](https://www.youtube.com/watch?v=ejBTV-V977A)
@@ -982,3 +986,5 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [DubApes Ft. Kinetikal - Alteration](https://www.youtube.com/watch?v=f5U4cnK6yCg)
 
 [Shackleton & Vengeance Tenfold](https://www.youtube.com/watch?v=-4A_3FpACxc)
+
+[Fraksha Ft. Diem & Brinks - Creepin' (Prod. By Filth Collins)](https://www.youtube.com/watch?v=nE9y7hkcd7w)
