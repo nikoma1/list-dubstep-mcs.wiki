@@ -744,10 +744,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [IBenji Ft. TaLabun - Boom](https://soundcloud.com/ibenjidub/ibenji-boom-feat-talabun-preview)
 
-[C-Side Ft. TaLabun - Wicked](https://soundcloud.com/c-sideuk/c-side-fttalabun-wicked-rinsefm-n-type-show)
-
-[Mentha & Shiva Ft. TaLabun - JUJU](https://soundcloud.com/talabun-mc/mentha-shiva-juju-ft-talabun)
-
 [Adeh Ft. TaLabun - Animality](https://www.youtube.com/watch?v=7abe25FU2g8)
 
 [Adeh Ft. TaLabun - Omnivorous](https://soundcloud.com/adeh-1/adeh-ft-talabun-mc)
@@ -765,6 +761,14 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [TaLabun - Grimeline (Prod. by Crim)](http://promodj.com/TaLabun/tracks/2536732/TaLabun_Grimeline_prod_by_Crim)
 
 [TaLabun - intRAW](http://promodj.com/TaLabun/tracks/2997737/intRAW)
+
+[TaLabun - Wicked](https://soundcloud.com/abyssalaudio/talabun-wicked-prod-c-side?in=abyssalaudio/sets/talabun-ep)
+
+[Talabun - Nocturnal](https://soundcloud.com/abyssalaudio/talabun-nocturnal-prod-by)
+
+[Talabun - Juju](https://soundcloud.com/abyssalaudio/talabun-juju-prod-by-mentha)
+
+[Talabun - Guns'n'Roses](https://soundcloud.com/abyssalaudio/talabun-gunsnroses-prod-by-de)
 
 [Vowid Ft. TaLabun - The Ritual](https://fatkidonfire.bandcamp.com/track/vowid-ft-talabun-mc-the-ritual)
 
@@ -991,3 +995,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Shackleton & Vengeance Tenfold](https://www.youtube.com/watch?v=-4A_3FpACxc)
 
 [Fraksha Ft. Diem & Brinks - Creepin' (Prod. By Filth Collins)](https://www.youtube.com/watch?v=nE9y7hkcd7w)
+
+[The Mouse Outfit Ft. Sparkz & Dubbul O - Who Gwan Test (Dom Hz Remix)](https://www.youtube.com/watch?v=jFXk_XXNI1o)
+
+[Bugzy Malone - M.E.N](https://www.youtube.com/watch?v=a7uhNjgqzlE)
