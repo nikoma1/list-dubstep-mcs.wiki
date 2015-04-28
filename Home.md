@@ -640,6 +640,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Balistiq Beats Ft. Riko - Rise The Machine (Yardman Riddim)](http://grooveshark.com/#!/s/Rise+The+Machine+Yardman+Riddim+feat+Riko/4v02gP?src=5)
 
+[Chase & Status Ft. Riko Dan, Trim & Scratchy - Top Shotta](https://www.youtube.com/watch?v=syKcx1vPcNg)
+
 **Rival**
 
 [Zha Ft. Rival - Warp](https://www.youtube.com/watch?v=cjD3eyGr3_8)
