@@ -138,6 +138,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Stenchman Ft. Doctor - Burning Cold](https://www.youtube.com/watch?v=f4JL1IhkjuU)
 
+[Plastician Ft. Doctor - Bad Like Us](https://soundcloud.com/plastician/plastician-bad-like-us-feat)
+
 **Durrty Goodz**
 
 [Durrty Goodz - Axiom EP](http://www.datpiff.com/Durrty-Goods-Durrty-Goodz-Axiom-Ep-Mixtape.219288.html)
