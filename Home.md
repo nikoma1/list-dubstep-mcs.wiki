@@ -42,6 +42,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Breeza - The Dopest](https://www.youtube.com/watch?v=sZgk5KDJ670)
 
+[Breeza, Sox, D.Knight, J-Man, Jinx & Turbo - The Dopest Remix (Weed Is Beautiful)](https://soundcloud.com/skinzmann/breeza-sox-dknight-j-man-jinx-turbo-the-dopest-remix-weed-is-beautiful)
+
 **Buggsy**
 
 [Joker Ft. Buggsy, Shadz, Scarz & Double - Back in the days](https://www.youtube.com/watch?v=Q4LWUYfuraQ)
