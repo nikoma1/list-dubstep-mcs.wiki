@@ -416,6 +416,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 **Lethal Bizzle**
 
+[Lethal Bizzle Ft. JME, Wiley, Chipmunk, Face, P Money, Ghetts & Kano - POW 2011 (Skream Remix)](https://www.youtube.com/watch?v=sQTKEp1i7Wk)
+
 [Lethal Bizzle Ft. JME, Wiley, Chipmunk, Face, P Money, Ghetts & Kano - POW 2011 (Coki Remix)](https://soundcloud.com/y-u-8/coki-dubstep-vs-pow-2011)
 
 [Lethal Bizzle - Against All Oddz (Prod. by Plastician)](https://www.youtube.com/watch?v=afEIXW5b1xg)
