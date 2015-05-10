@@ -356,6 +356,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [JME - Work](http://vimeo.com/82842405)
 
+[JME - Test Me](https://soundcloud.com/fromtheartmusic/jme-test-me)
+
 **Juiceman**
 
 [El-B Ft. Juiceman - Buck & Bury](https://www.youtube.com/watch?v=3ZiAL0w1R5g)
@@ -413,6 +415,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Balistiq Beats Ft. Killa P - Wickedest Ting (Yardman Riddim) [Keysound Recordings 2011]](http://grooveshark.com/#!/s/Wickedest+Ting+Yardman+Riddim+feat+Killa+P/4v01ZZ?src=5)
 
 **Lethal Bizzle**
+
+[Lethal Bizzle Ft. JME, Wiley, Chipmunk, Face, P Money, Ghetts & Kano - POW 2011 (Coki Remix)](https://soundcloud.com/y-u-8/coki-dubstep-vs-pow-2011)
 
 [Lethal Bizzle - Against All Oddz (Prod. by Plastician)](https://www.youtube.com/watch?v=afEIXW5b1xg)
 
