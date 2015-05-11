@@ -158,6 +158,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Durrty Goodz - AKA Kingah](https://www.youtube.com/watch?v=OEn7kUkyYxo)
 
+[Durtty Goodz - David Rodigan](https://www.youtube.com/watch?v=bANrmq3TAx0)
+
 **Einstein**
 
 [Noah D Ft. Einstein - Killing Time](https://www.youtube.com/watch?v=8xZ3XnLXGWY)
