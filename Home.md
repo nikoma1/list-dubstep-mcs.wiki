@@ -842,6 +842,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Trim & Roachee spitting over 'Mark One - Slow Down'](https://www.youtube.com/watch?v=1iFKj0k82kE)
 
+[Content Ft. Trim - TrailerTent](https://soundcloud.com/encryptedaudio/content-trailertent-ft-trim-free-download)
+
 **Virus Syndicate**
 
 [Milanese vs Virus Syndicate - Dead Man Walking](https://www.youtube.com/watch?v=R8-4Aos6smI)
