@@ -246,8 +246,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Foreign Beggars Ft. Alix Perez - LDN](https://www.youtube.com/watch?v=6Y3GIxRlT6s)
 
-[Foreign Beggars & Chasing Shadows- Typhoon](https://soundcloud.com/foreignbeggars/1-foreign-beggars-feat-chasing-shadows-typhoon)
-
 **Grilza**
 
 [Gatekeeper And Grilza - Truth In The Booth](https://www.youtube.com/watch?v=A3xKt_yW4PQ)
@@ -329,6 +327,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Jammer - I'm a Big Man (Benga & Coki - Night)](http://jammer.bandcamp.com/track/im-a-big-man)
 
 [Jammer - Burnin' (Coki - Burnin')](https://www.youtube.com/watch?v=cF7ZtIMLCpI)
+
+[Jammer - Mr Lover Man (Prod. by Benga)](https://soundcloud.com/vhumvhum/jammer-mr-lover-man-prod-by-benga )
 
 **JME**
 
@@ -558,6 +558,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Sir Spyro Ft. Footsie - Night shift](https://www.youtube.com/watch?v=TItlHQoE0xA)
 
+[Sir Spyro Ft. Footsie, Lay Z, Blacks & Little Dee - Night Shift Remix](https://soundcloud.com/vhumvhum/night-shift-ft-footsie-lay-z)
+
 [Footsie Ft JME, D Double E, P Money, Jammer & Chronik - Spookfest (Filth Collins Rmx)](https://www.youtube.com/watch?v=xtHtTh-rSms)
 
 [True Tiger Ft. Newham Generals - Top of the chain](https://www.youtube.com/watch?v=upjBeZrG6Qk)
@@ -575,6 +577,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [D Double E Ft. Snoop Dogg, P Money & Professor Green - Be Like Me Remix](https://www.youtube.com/watch?v=bPUSA_vcT0g)
 
 [Starkey Ft. D Double E - Screwed On](https://soundcloud.com/selftitledmag/starkey-feat-d-double-e-screwed-on)
+
+[D double E vs 'Coki - Jim Brown'](https://soundcloud.com/y-u-8/d-double-vs-coki)
 
 **No Lay**
 
