@@ -456,7 +456,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Vital Techniques & Mikey B Ft. M.I.K & Devilman - About That Time](https://www.youtube.com/watch?v=MGDmGkDCexE)
 
-[Vital Techniques & Mikey B Ft. M.I.K & Devilman - About That Time (BadKlaat Remix)](https://soundcloud.com/badklaat/vital-techniques-mikey-b-about-that-time-ft-mik-devilman-badklaat-remix)
+[Vital Techniques & Mikey B Ft. M.I.K & Devilman - About That Time (BadKlaat Remix)](http://mp3.juno.co.uk/MP3/SF2406523-02-01-02.mp3)
 
 [Starkey Ft. M.I.K - Minus 2](https://www.youtube.com/watch?v=xZQpc5cdCaU)
 
