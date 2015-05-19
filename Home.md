@@ -222,7 +222,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Truth Ft. Flowdan - Madman](https://soundcloud.com/firepowerrecs/2-truth-madman-feat-flowdan)
 
-[DECiBEL Ft. Flowdan - Skanks (ENiGMA Dubz remix)](https://soundcloud.com/enigmadubz/decibel-feat-flowdan-skanks)
+[DECiBEL Ft. Flowdan - Skanks (ENiGMA Dubz Remix)](https://www.youtube.com/watch?v=9UatesdCvGo)
 
 [Core Ft. Flowdan, Wiley, Riko Dan - Entourage](https://www.youtube.com/watch?v=mJb-I1KI5d0)
 
