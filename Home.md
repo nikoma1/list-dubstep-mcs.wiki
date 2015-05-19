@@ -150,7 +150,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Starkey Ft. Durrty Goodz - Gutter Music](https://www.youtube.com/watch?v=w4J7jLohTvc)
 
-[Blackdown Ft. Durrty Goodz - Concrete Streets](http://grooveshark.com/#!/s/Concrete+Streets+featuring+Durrty+Goodz/2sngB1?src=5)
+[Blackdown Ft. Durrty Goodz - Concrete Streets](https://soundcloud.com/vhumvhum/dusk-blackdown-ft-durtty-goodz-concrete-streets)
 
 [Durrty Goodz - This Is What They Want](https://www.youtube.com/watch?v=tOl7jsBGkKU)
 
@@ -250,7 +250,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Gatekeeper And Grilza - Truth In The Booth](https://www.youtube.com/watch?v=A3xKt_yW4PQ)
 
-[Gatekeeper Ft. Grilza & Dread MC - Ignite](http://grooveshark.com/#!/s/Ignite/4v2MlZ?src=5)
+[Gatekeeper Ft. Grilza & Dread MC - Ignite](https://www.youtube.com/watch?v=kiHNE9Z_cyw)
 
 [Gatekeeper Ft. Grilza & Dread MC - Ignite (Statix Remix)](https://www.youtube.com/watch?v=z1QJRnBedB0)
 
