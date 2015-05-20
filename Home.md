@@ -8,6 +8,8 @@ This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just t
 
 [Balistiq Beats Ft. Badness - Record Breaker (Yardman Riddim)](http://grooveshark.com/#!/s/Record+Breaker+Yardman+Riddim+feat+Badness/4v02qR?src=5)
 
+[Badness Ft. Skepta & Lil Nasty - Nightmare (Mensah Remix)](https://www.youtube.com/watch?v=jX3wXKukYZA)
+
 **Beezy**
 
 [Beezy ‎– Lost In Translation](http://www.discogs.com/Beezy-Lost-In-Translation/release/4698877)
@@ -246,6 +248,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Foreign Beggars Ft. Alix Perez - LDN](https://www.youtube.com/watch?v=6Y3GIxRlT6s)
 
+**Frisco**
+
+[Frisco - Darkside (Prod By Semothy Jones)](https://www.youtube.com/watch?v=ZeH5rBORzv0)
+
+[Frisco Ft. Skepta - We Don't Believe You](https://www.youtube.com/watch?v=7oTQz3TrBL8)
+
 **Grilza**
 
 [Gatekeeper And Grilza - Truth In The Booth](https://www.youtube.com/watch?v=A3xKt_yW4PQ)
@@ -415,6 +423,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Killa P - Me Real](https://soundcloud.com/killa-p-music/killa-p-me-real-prod-by-so)
 
 [Balistiq Beats Ft. Killa P - Wickedest Ting (Yardman Riddim) [Keysound Recordings 2011]](http://grooveshark.com/#!/s/Wickedest+Ting+Yardman+Riddim+feat+Killa+P/4v01ZZ?src=5)
+
+**Kozzie**
+
+[Kozzie Ft. Merky Ace - Back To Take What's Mine](https://soundcloud.com/vhumvhum/kozzie-ft-merky-ace-back-to-take-whats-mine-prod-by-cotti)
+
+[Kozzie - My Life](https://www.youtube.com/watch?v=j00Ln0K0Zn0)
 
 **Lethal Bizzle**
 
@@ -898,8 +912,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 **Others**
 
-[Frisco - Darkside (Prod By Semothy Jones)](https://www.youtube.com/watch?v=ZeH5rBORzv0)
-
 [Plastician Ft. Shizzle, Fresh & Napper - Cha Vocal](https://www.youtube.com/watch?v=yqYkQPenGug)
 
 [Mark One Ft. JSD - Stand Up](http://grooveshark.com/#!/s/Stand+Up+Mark+One+and+JSD/3PyuIq?src=5)
@@ -1017,5 +1029,3 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [The Mouse Outfit Ft. Sparkz & Dubbul O - Who Gwan Test (Dom Hz Remix)](https://www.youtube.com/watch?v=jFXk_XXNI1o)
 
 [Bugzy Malone - M.E.N](https://www.youtube.com/watch?v=a7uhNjgqzlE)
-
-[Kozzie - My Life](https://www.youtube.com/watch?v=j00Ln0K0Zn0)
