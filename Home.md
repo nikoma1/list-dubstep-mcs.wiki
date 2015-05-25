@@ -422,7 +422,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [The Earlyman Ft. Killa P - Malarkey (Kalbata Remix)](https://soundcloud.com/stopstartrecords/02-malarkey-kalbata-remix)
 
-[The Earlyman Ft. Killa P - Malarkey (The Bug Remix)](http://grooveshark.com/#!/s/Malarkey+The+Bug+Remix/45aWXY?src=5)
+[The Earlyman Ft. Killa P - Malarkey (The Bug Remix)](https://www.youtube.com/watch?v=05IPuxKaE5k)
 
 [Killa P - Brown Bread](https://soundcloud.com/killa-p-music/brown-bread)
 
@@ -852,7 +852,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 **Trim**
 
-[Skream Ft. Trim - Tweedle Dee, Tweedle Dumb](http://grooveshark.com/#!/s/Tweedle+Dee+Tweedle+DUMB+Feat+Trim/4ld1bV?src=5)
+[Skream Ft. Trim - Tweedle Dee, Tweedle Dumb](https://soundcloud.com/vhumvhum/skream-ft-trim-tweedle-dee-tweedle-dumb)
 
 [Trim - Brothers (Instrumental is 'JME - African Zulu Warrior')](https://www.youtube.com/watch?v=n8qnw7YlHHI)
 
@@ -878,7 +878,7 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Milanese vs Virus Syndicate - Dead Man Walking (Distance Remix)](http://grooveshark.com/#!/s/Dead+Man+Walking+Distance+Remix/2BexJw?src=5)
 
-[Milanese vs Virus Syndicate - Dead Man Walking VIP](http://grooveshark.com/#!/s/Dead+Man+Walking+V+I+P/4kHupq?src=5)
+[Milanese vs Virus Syndicate - Dead Man Walking VIP](https://www.youtube.com/watch?v=WYGSHFU2UQU)
 
 [Virus Syndicate - Slow Down](https://www.youtube.com/watch?v=Xj4bXFplcsw)
 
