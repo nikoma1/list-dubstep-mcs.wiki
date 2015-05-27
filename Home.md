@@ -348,6 +348,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Jammer - Mr Lover Man (Prod. by Benga)](https://soundcloud.com/vhumvhum/jammer-mr-lover-man-prod-by-benga )
 
+[Jammer Ft. Viper, Jme, B Live, Scratchy, Lay Z, Sox & Flowdan - Big Man (Hatcha & Lost Remix)](https://soundcloud.com/djhatcha/hatcha-vs-lost-jammer-big-mans-ft-jme-scratchy-viper-flowdan-b-live-sox-layz-e-v2)
+
 **JME**
 
 [JME - Pence (Prod. Wiley)](https://www.youtube.com/watch?v=pE_k2HJI3Ro)
@@ -433,6 +435,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Killa P - Me Real](https://soundcloud.com/killa-p-music/killa-p-me-real-prod-by-so)
 
 [Balistiq Beats Ft. Killa P - Wickedest Ting (Yardman Riddim) [Keysound Recordings 2011]](http://grooveshark.com/#!/s/Wickedest+Ting+Yardman+Riddim+feat+Killa+P/4v01ZZ?src=5)
+
+[Killa P & Rampz - Can't Violate Us (Wayfarer Bootleg)](https://soundcloud.com/vhumvhum/killa-p-rampz-cant-violate-us-wayfarer-bootleg)
 
 **Kozzie**
 
@@ -1037,3 +1041,5 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [The Mouse Outfit Ft. Sparkz & Dubbul O - Who Gwan Test (Dom Hz Remix)](https://www.youtube.com/watch?v=jFXk_XXNI1o)
 
 [Bugzy Malone - M.E.N](https://www.youtube.com/watch?v=a7uhNjgqzlE)
+
+[Phlank & Traverse - War Fire (Version)](https://soundcloud.com/phlank/phlank-traverse-war-fire-version)
