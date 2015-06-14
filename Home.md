@@ -660,6 +660,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Sukh Knight & OGz - Shutdown](https://soundcloud.com/sukhknight/sukh-knight-ogz-p-money-little)
 
+[P Money - Slang Like This (Kromestar Remix)](https://www.youtube.com/watch?v=TGmzpcN2BVM)
+
 **Rider Shafique**
 
 [Author Ft. Rider Shafique - Keep Moving](https://soundcloud.com/j-sparrow/author-ft-rider-shafique-keep)
@@ -691,6 +693,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Balistiq Beats Ft. Riko - Rise The Machine (Yardman Riddim)](http://grooveshark.com/#!/s/Rise+The+Machine+Yardman+Riddim+feat+Riko/4v02gP?src=5)
 
 [Chase & Status Ft. Riko Dan, Trim & Scratchy - Top Shotta](https://www.youtube.com/watch?v=syKcx1vPcNg)
+
+[Riko Dan - Introduction (Prod. by Hatcha)](https://soundcloud.com/keepinitgrimy/riko-dan-introduction)
 
 **Rival**
 
