@@ -26,6 +26,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Big H & 9 Milli Major spitting over 'Zomby - Spliff Dub (Sukh Knight Remix)'](https://www.youtube.com/watch?v=fO7OLn-dONc)
 
+[Big H - Re Offend](https://www.youtube.com/watch?v=xZwcz-63lPM)
+
 [Milli Major Ft. Big H - Murder Request](https://www.youtube.com/watch?v=nSEPEIa2nMo)
 
 **Blacks**
@@ -618,6 +620,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Jakes Ft. Footsie - Certified](https://www.youtube.com/watch?v=sOUlFJ50Yi4)
 
+[Riddim Commission Ft. Newham Generals & Mr Hudson - Battle (Last Japan Remix)](https://soundcloud.com/mixmag-1/riddim-commission-battle-feat)
+
+[Riddim Commission Ft. Newham Generals & Mr Hudson - Battle](https://soundcloud.com/riddimcommission/riddim-commission-battle-ft-4)
+
 **No Lay**
 
 [Grim Sickers Ft. No Lay - Jenga (Wen Celestial Mix)](https://soundcloud.com/w3n/grim-sickers-no-lay-jenga-wen-celestial-mix)
@@ -669,6 +675,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Cotti Ft. P Money & Blacks - Going To War (J Beatz Remix)](https://soundcloud.com/jbeatzmusic/cotti-feat-p-money-blacks)
 
 [MRK1 Ft. P Money - Hit The Deck](https://www.youtube.com/watch?v=76i7VkmpSKI)
+
+[P Money - The Prince](https://www.youtube.com/watch?v=1wSz47siKzE)
 
 **Rider Shafique**
 
@@ -942,6 +950,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Geeneus - Now Is The Time (Skreamix)](https://www.youtube.com/watch?v=Ja2ld8VD7nQ)
 
+[Distinct Motive - Commodious (Wiley Dub)](https://soundcloud.com/distinctmotive/distinct-motive-commodious-wiley-dubclip)
+
 **Others**
 
 [Plastician Ft. Shizzle, Fresh & Napper - Cha Vocal](https://www.youtube.com/watch?v=yqYkQPenGug)
@@ -1065,3 +1075,9 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Nomine Ft. 9er - 99' Aachen](https://amaruk.bandcamp.com/track/99-aachen-ft-9er)
 
 [Nomine Ft. Duff & 9ner](https://soundcloud.com/nominesound/japan_uk_grime_nomine_ft_duff_9ner)
+
+[Milli Major Ft. Maxwell D & Bossman Birdie - War We (Prod. by Sukh Knight)](https://www.youtube.com/watch?v=89C25mBc_Jg)
+
+[Plastician Ft. Jammz - London Living](https://www.youtube.com/watch?v=wWYoHGo7c1E)
+
+[Mic Ty - Knewham (Prod. by DJ Wonder & Plastician)](https://soundcloud.com/mictyuk/micty-knewham)
