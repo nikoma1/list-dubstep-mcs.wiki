@@ -1081,3 +1081,5 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Plastician Ft. Jammz - London Living](https://www.youtube.com/watch?v=wWYoHGo7c1E)
 
 [Mic Ty - Knewham (Prod. by DJ Wonder & Plastician)](https://soundcloud.com/mictyuk/micty-knewham)
+
+[LX One Ft. Illaman - Get Them Hype](https://www.youtube.com/watch?v=vfyaW9-FH_o)
