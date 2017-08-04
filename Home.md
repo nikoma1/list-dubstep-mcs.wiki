@@ -1,4 +1,4 @@
-This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology and delrefugio for many suggestions! There probably shouldn't be any brostep (but sometimes it's hard to decide what's tearout and what's brostep).
+This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just tunes or short freestyles, no full sets. PM nikoma at reddit if you want some tune to be added, there are also a few dancehall deejays in there. MCs are ordered alphabetically except for the "others" category on the bottom. Props to aydiology, delrefugio and DatRandomGuyTho for many suggestions! There probably shouldn't be any brostep (but sometimes it's hard to decide what's tearout and what's brostep).
 
 **Badness**
 
@@ -31,6 +31,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Big H - Re Offend](https://www.youtube.com/watch?v=xZwcz-63lPM)
 
 [Milli Major Ft. Big H - Murder Request](https://www.youtube.com/watch?v=nSEPEIa2nMo)
+
+**Big Narstie**
+
+[Big Narstie - Gas Leak (LamzTea, Lemzly Dale & Sonny Corona Remix)](https://soundcloud.com/lemzlydale/big-narstie-gas-leak-lamztea)
+
+[Moody Good Ft. Big Narstie - Ziambey](https://soundcloud.com/moodygood/ziambey-feat-big-narstie)
 
 **Blacks**
 
@@ -166,6 +172,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Plastician Ft. Doctor - Bad Like Us](https://soundcloud.com/plastician/plastician-bad-like-us-feat)
 
+[Squarewave & Doctor - Police Officer (Vital Techniques & Mikey B Remix)](https://www.youtube.com/watch?v=z7DcRyG_2Pw)
+
 **Durrty Goodz**
 
 [Durrty Goodz - Axiom EP](http://www.datpiff.com/Durrty-Goods-Durrty-Goodz-Axiom-Ep-Mixtape.219288.html)
@@ -270,6 +278,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Lady Chann Ft. Flowdan - Knowledge (Prod. by Sukh Knight)](https://soundcloud.com/ladychannofficial/knowledge-lady-chann-ft-flowdan)
 
+[Flowdan - Flatline (LAS - Pocosink (Commodo Remix))](https://www.youtube.com/watch?v=R493taEeI54)
+
 **Foreign Beggars**
 
 [Foreign Beggars - Flying To Mars (Prod. By Alix Perez)](https://www.youtube.com/watch?v=zgWApfPXvXw)
@@ -357,6 +367,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Truth Ft. Ill Chill & Lelijveld - Broken](https://soundcloud.com/keepdeep/truth-broken-ft-ill-chill-lelijveld-edmcom-premiere)
 
 [Demon Ft. Ill Chill - Momentary](https://www.youtube.com/watch?v=mzsd4XuDiWM)
+
+[A:Grade & Ill Chill - Embers](https://soundcloud.com/keepdeep/agrade-ill-chill-embers-premiere)
 
 **Izzie Gibbs**
 
@@ -486,6 +498,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Bukkha ft. Killa P - Death Chat](https://www.youtube.com/watch?v=cSjKoLDyKnU)
 
+[The Bug & Killa P - Leng (Skeng Pt. 2)](https://soundcloud.com/killa-p-music/the-bug-killa-p-leng-fin2)
+
 **Kozzie**
 
 [Kozzie Ft. Merky Ace - Back To Take What's Mine](https://soundcloud.com/vhumvhum/kozzie-ft-merky-ace-back-to-take-whats-mine-prod-by-cotti)
@@ -535,6 +549,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Vital Techniques & Mikey B Ft. M.I.K & Devilman - About That Time (BadKlaat Remix)](http://mp3.juno.co.uk/MP3/SF2406523-02-01-02.mp3)
 
 [Starkey Ft. M.I.K - Minus 2](https://www.youtube.com/watch?v=xZQpc5cdCaU)
+
+[M.I.K - Ice Rink (Mr. K Remix)](https://soundcloud.com/versioncollective/mik-ice-rink-mrk-remix-sound-system-selects-vccf002-free-compilation)
 
 **Marger**
 
@@ -717,6 +733,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [MRK1 Ft. P Money - Hit The Deck](https://www.youtube.com/watch?v=76i7VkmpSKI)
 
 [P Money - The Prince](https://www.youtube.com/watch?v=1wSz47siKzE)
+
+[P Money on Emalkay - Crusader](https://www.youtube.com/watch?v=YUJJpcBgH_M)
 
 **Rider Shafique**
 
@@ -1000,6 +1018,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Distinct Motive - Commodious (Wiley Dub)](https://soundcloud.com/distinctmotive/distinct-motive-commodious-wiley-dubclip)
 
+[Wiley - Step 20 (Arkwright Remix)](https://soundcloud.com/arkwrightmusic/wiley-step-20-arkwright-remix)
+
 **Others**
 
 [Plastician Ft. Shizzle, Fresh & Napper - Cha Vocal](https://www.youtube.com/watch?v=yqYkQPenGug)
@@ -1027,8 +1047,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Megalodon Ft. Gravity - Next Level](https://www.youtube.com/watch?v=gG6gMl_GVu8)
 
 [Dread MC - Trippin (Jakes Remix)](https://www.youtube.com/watch?v=cSXPu4lucok)
- 
-[Moody Good Ft. Big Narstie - Ziambey](https://soundcloud.com/moodygood/ziambey-feat-big-narstie)
  
 [Sunchase & Nickbee Ft. Codebreaker & Sense - Tongue Lash](https://www.youtube.com/watch?v=ppYVz7i6is8)
  
@@ -1139,3 +1157,11 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Yo Gotti ft. T.I. - King Shit (Kelly Dean Remix)](https://www.youtube.com/watch?v=B_hmYzOdP98)
 
 [Kelly Dean ft. Armanni Reign - Bloodline](https://soundcloud.com/kellydean/kelly-dean-bloodline-feat-armanni-reign-silent-motion-records-1)
+
+[Squarewave ft. Celph Titled & Faez One - Time Kills (Vital Techniques Remix)](https://www.youtube.com/watch?v=hA9T0TQhXfA)
+
+[Wretch 32 ft. Etta Bond - Forgiveness (Hatcha & Lost Remix)](https://www.youtube.com/watch?v=TQ6nUIMM3-Y)
+
+[Loefah ft. Fudz - My G](https://www.youtube.com/watch?v=DOeXX5VUuQw)
+
+[Rod Azlan - Selektah! (Prod. The Others)](https://www.youtube.com/watch?v=5Jzss5nnFXk)
