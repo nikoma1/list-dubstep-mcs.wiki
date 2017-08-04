@@ -10,6 +10,8 @@ This is a list of dubstep (or dubsteppy grime) with MCs spitting/talking, just t
 
 [Badness Ft. Skepta & Lil Nasty - Nightmare (Mensah Remix)](https://www.youtube.com/watch?v=jX3wXKukYZA)
 
+[Mumdance ft. Badness - Sacrifice (Jack Sparrow Remix)](https://www.youtube.com/watch?v=W05i4nIFXq0)
+
 **Beezy**
 
 [Beezy ‎– Lost In Translation](http://www.discogs.com/Beezy-Lost-In-Translation/release/4698877)
@@ -68,11 +70,23 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Skitz Ft. Buggsy - Born Inna System (RSD Remix)](https://www.youtube.com/watch?v=x9o7FY2syng)
 
+**Charlie P**
+
+[Mungo's Hi Fi Ft. Charlie P - Rules of the Dance (Kahn Remix)](https://www.youtube.com/watch?v=66muG40NZYY)
+
+[Mungo’s Hi Fi ft. Charlie P - Rules of the Dance (JD Mix)](https://www.youtube.com/watch?v=GEIxfglfXLI)
+
 **Collinjah**
 
 [J:Kenzo Ft. Collinjah - Straight Defeat](https://soundcloud.com/mixmag-1/premiere-jkenzo-straight-defeat)
 
 [J:Kenzo Ft. Collinjah - Straight Defeat (Caspa Remix)](https://www.youtube.com/watch?v=VGz9X327FD0)
+
+**Crazy D**
+
+[Distance Ft. Crazy D - Worries Again](https://www.youtube.com/watch?v=XnOCyiQaOBs)
+
+[Abstrakt Sonance ft. Crazy D - Big Gunz](https://www.youtube.com/watch?v=-KOPTBWie9Y)
 
 **Devilman AKA D-E-Velopment**
 
@@ -190,6 +204,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Darx Ft. Many MCs - 8 Bar Statement](https://soundcloud.com/fiasqo1/8bar-statment)
 
+**Flipz**
+
+[Reamz & Flipz - Distant Horizon](https://www.youtube.com/watch?v=oSf6X2Gwgqk)
+
+[Reamz & Flipz - Distant Horizon (Leon Switch Remix)](https://www.youtube.com/watch?v=T12FWleQfuI)
+
 **Flowdan**
 
 [The Bug Ft. Killa P & Flowdan - Skeng](https://www.youtube.com/watch?v=MfP20D_V0Zg)
@@ -258,6 +278,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Foreign Beggars Ft. Alix Perez - LDN](https://www.youtube.com/watch?v=6Y3GIxRlT6s)
 
+[Foreign Beggars - LDN (Eddie K & Statix Remix)](https://www.youtube.com/watch?v=kFoZgrmlfOU)
+
+[Foreign Beggars ft. Asa & Sorrow - The Bits (Mystry Remix)](https://www.youtube.com/watch?v=4XE5nbkHO2M)
+
 **Frisco**
 
 [Frisco - Darkside (Prod By Semothy Jones)](https://www.youtube.com/watch?v=ZeH5rBORzv0)
@@ -265,6 +289,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Frisco Ft. Skepta - We Don't Believe You](https://www.youtube.com/watch?v=7oTQz3TrBL8)
 
 [Frisco Ft. Wiley - Can't Test Me](https://www.youtube.com/watch?v=0Prg-ht1oRU)
+
+[LX One ft. Frisco - Roll Out](https://www.youtube.com/watch?v=kqKHKRI6YlU)
 
 **Ghetts**
 
@@ -281,6 +307,12 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Gatekeeper Ft. Grilza & Dread MC - Ignite](https://www.youtube.com/watch?v=kiHNE9Z_cyw)
 
 [Gatekeeper Ft. Grilza & Dread MC - Ignite (Statix Remix)](https://www.youtube.com/watch?v=z1QJRnBedB0)
+
+**Gucci Mane**
+
+[Rusko ft. Gucci Mane - Got Da Groove](https://www.youtube.com/watch?v=gaHMkZdqc1U)
+
+[Gucci Mane - I Be Everywhere (Mumdance Remix)](https://www.youtube.com/watch?v=UFJR5f7NiPg)
 
 **Hitman**
 
@@ -340,11 +372,15 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Core Ft. Jamakabi - Civil War (Shredexx Remix)](https://www.youtube.com/watch?v=XwajlvhOTw8)
 
+[Sleeper & Jamakabi - Civil War 2016](https://www.youtube.com/watch?v=bovaU8aUMUQ)
+
 [Standard Procedure Ft. Jamakabi - Concrete Jungle](https://www.youtube.com/watch?v=_3por17mXR0)
 
 [MRK1 Ft. Jamakabi - Deeper Than You](https://soundcloud.com/midication-1/mrk1-deeper-than-you-ft)
 
 [Balistiq Beats Ft. Jamakabi - Concrete Jungle (Yardman Riddim)](http://grooveshark.com/#!/s/Concrete+Jungle+Yardman+Riddim+feat+Jamakabi/4v02FU?src=5)
+
+[Jamakabi - Hot It Up (Kahn & Neek Remix)](https://www.youtube.com/watch?v=SS7YUc-hMHY)
 
 **Jammer**
 
@@ -448,6 +484,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Killa P & Rampz - Can't Violate Us (Wayfarer Bootleg)](https://soundcloud.com/vhumvhum/killa-p-rampz-cant-violate-us-wayfarer-bootleg)
 
+[Bukkha ft. Killa P - Death Chat](https://www.youtube.com/watch?v=cSjKoLDyKnU)
+
 **Kozzie**
 
 [Kozzie Ft. Merky Ace - Back To Take What's Mine](https://soundcloud.com/vhumvhum/kozzie-ft-merky-ace-back-to-take-whats-mine-prod-by-cotti)
@@ -539,6 +577,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Mavado - Dem A Talk (Compa VIP Remix)](https://www.youtube.com/watch?v=jnOapFqVtRA&hd=1)
 
 [Mavado - Dem A Talk (Nanobyte Refix)](https://www.youtube.com/watch?v=7ea0W8Sn2cU)
+
+[Mavado - Dem A Talk (Kragen Remix)](https://soundcloud.com/thekragen/mavado-dem-a-talk-remix-full)
 
 [Benton - Dem A Gassed](https://www.youtube.com/watch?v=ynMO2Ic8kl0)
 
@@ -712,6 +752,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Riko Dan - Introduction (Prod. by Hatcha)](https://soundcloud.com/keepinitgrimy/riko-dan-introduction)
 
+[Pinch & Mumdance ft. Riko Dan - Big Slug (Walton Remix)](https://soundcloud.com/waltonmcr/pinch-mumdance-ft-riko-dan-big-slug-walton-remix)
+
 **Rival**
 
 [Zha Ft. Rival - Warp](https://www.youtube.com/watch?v=cjD3eyGr3_8)
@@ -782,6 +824,8 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Thelem Ft. T-Man - Bring Me Down VIP](https://www.youtube.com/watch?v=lOgkWOJ6Bdw)
 
+[Truth ft. T-Man - Soldier](https://soundcloud.com/truthdubstep/soldier)
+
 **TaLabun**
 
 [De Niro & Ezra Ft. TaLabun - Man Down](https://soundcloud.com/deniro/ezra-feat-talabun-man-down)
@@ -843,6 +887,10 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Talabun - Guns'n'Roses](https://soundcloud.com/abyssalaudio/talabun-gunsnroses-prod-by-de)
 
 [Vowid Ft. TaLabun - The Ritual](https://fatkidonfire.bandcamp.com/track/vowid-ft-talabun-mc-the-ritual)
+
+[Dub Killer ft. Talabun - Murk & Disappear](https://www.youtube.com/watch?v=YgKX7VMy3e0)
+
+[Dub Killer ft. Talabun - Murk & Disappear (The Widdler Remix)](https://www.youtube.com/watch?v=Wh7mvR0y9Xo)
 
 **Tempa T**
 
@@ -964,8 +1012,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 
 [Author Ft. Jehst & Stig Of The Dump - In the sky](https://www.youtube.com/watch?v=_iqJjUoJnbE)
 
-[Distance Ft. Crazy D - Worries Again](https://www.youtube.com/watch?v=XnOCyiQaOBs)
-
 [Skream Ft. Murs - 8 Bit Baby](https://www.youtube.com/watch?v=Fy-OIPMilWo)
 
 [MONSTA Ft. Mr. Key - Space Raiders](https://www.youtube.com/watch?v=8unyc4eEH7o)
@@ -977,8 +1023,6 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Landslide Vs. Slaughter mob - Splurt (Skream Remix)](https://www.youtube.com/watch?v=UQ-IPkCQm-I)
 
 [My Nu Leng & Pasteman Ft. Karizma - 2Two's ](https://www.youtube.com/watch?v=BbyYBjV7UgE)
-
-[Mungo's Hi Fi Ft. Charlie P - Rules of the Dance Ft. (Kahn Remix) ](https://www.youtube.com/watch?v=66muG40NZYY)
 
 [Megalodon Ft. Gravity - Next Level](https://www.youtube.com/watch?v=gG6gMl_GVu8)
 
@@ -1083,3 +1127,15 @@ Beezy - A Day In The Life (Free Album, can't find working link)
 [Mic Ty - Knewham (Prod. by DJ Wonder & Plastician)](https://soundcloud.com/mictyuk/micty-knewham)
 
 [LX One Ft. Illaman - Get Them Hype](https://www.youtube.com/watch?v=vfyaW9-FH_o)
+
+[Central Spillz - I Wish (Eddie K Remix)](https://www.youtube.com/watch?v=JjUf-oQozSw)
+
+[Stormzy - Shut Up (Asa & Sorrow VIP)](https://soundcloud.com/asamusicofficial/stormzy-vip)
+
+[Ludacris - How Low (Caspa Remix)](https://www.youtube.com/watch?v=DIeAfXYpEqI)
+
+[A$AP Rocky ft. Drake, 2 Chainz & Kendrick Lamar - Fuckin’ Problems (Truth Remix)](https://www.youtube.com/watch?v=3EZn-wbvi9M)
+
+[Yo Gotti ft. T.I. - King Shit (Kelly Dean Remix)](https://www.youtube.com/watch?v=B_hmYzOdP98)
+
+[Kelly Dean ft. Armanni Reign - Bloodline](https://soundcloud.com/kellydean/kelly-dean-bloodline-feat-armanni-reign-silent-motion-records-1)
